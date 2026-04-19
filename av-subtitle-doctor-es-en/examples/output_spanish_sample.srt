@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,200
+Hola, creo que primero deberíamos limpiarlo.
+
+2
+00:00:02,500 --> 00:00:05,300
+Funciona como transcripción, pero no tanto como subtítulo.
+
+3
+00:00:05,600 --> 00:00:08,600
+Las líneas son demasiado largas y el tono suena demasiado formal.
+
+4
+00:00:08,900 --> 00:00:11,500
+Vamos a hacerlo más corto y más fácil de leer.

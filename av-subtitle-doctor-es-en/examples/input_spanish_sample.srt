@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,500
+Hola, vale, ya estamos aquí.
+
+2
+00:00:02,700 --> 00:00:05,400
+La verdad es que este audio estaba bastante desordenado...
+
+3
+00:00:05,700 --> 00:00:08,800
+Pero quería ver si podíamos dejarlo más natural para subtítulos.
+
+4
+00:00:09,100 --> 00:00:12,500
+Sí, porque literalmente suena demasiado escrito.

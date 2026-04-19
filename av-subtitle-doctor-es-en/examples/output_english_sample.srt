@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,500
+Hi, okay, here we are.
+
+2
+00:00:02,700 --> 00:00:05,400
+Honestly, this audio was pretty messy…
+
+3
+00:00:05,700 --> 00:00:08,800
+But I wanted to see if we could make it sound more natural in subtitles.
+
+4
+00:00:09,100 --> 00:00:12,500
+Yeah, because it sounds far too written.
